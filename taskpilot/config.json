@@ -1,0 +1,15 @@
+{
+  "app_name": "TaskPilot",
+  "database_path": "database/taskpilot.db",
+  "log_path": "logs/taskpilot.log",
+  "theme": "flatly",
+  "default_category": "General",
+  "date_format": "%Y-%m-%d",
+  "window": {
+    "width": 1180,
+    "height": 760,
+    "min_width": 980,
+    "min_height": 640
+  }
+}
+
